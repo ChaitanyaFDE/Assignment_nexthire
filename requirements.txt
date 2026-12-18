@@ -1,0 +1,4 @@
+requests>=2.31,<3
+pytest>=8,<9
+jsonschema>=4.20,<5
+playwright>=1.40,<2
